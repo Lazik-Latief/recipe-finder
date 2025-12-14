@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Search App</title>
+
+  <!-- CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- main box -->
+  <div class="app">
+
+    <h1>🍳 Recipe Search</h1>
+    <p class="subtitle">Find recipes by name</p>
+
+    <!-- search area -->
+    <div class="search-box">
+      <input 
+        type="text" 
+        id="recipeInput" 
+        placeholder="Type recipe name (cake, pasta...)"
+      >
+      <button id="findBtn">Find Recipes</button>
+    </div>
+
+    <!-- recipes will come here -->
+    <div id="recipeList" class="recipes-container"></div>
+
+  </div>
+
+  <!-- JS file -->
+  <script src="script.js"></script>
+</body>
+</html>
